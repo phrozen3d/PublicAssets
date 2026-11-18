@@ -1,29 +1,28 @@
 {
-  "schema_version": 1,
-  "launcher": {
-    "latest_version": "1.0.6",
-    "release_date": "2026-10-27",
-    "release_notes": "改善 SLA 支撐的頭部路徑與橋接間距，支撐異常時會顯示警告；修正支撐參數為 0 或支撐計算卡住的問題；印表機連線元件安全性更新。",
-    "release_notes_url": null,
-    "download_page_url": "https://github.com/phrozen3d/PublicAssets/releases/tag/runtime-1.0.6.3",
-    "installer": {
-      "win_x64": {
-        "url": "https://github.com/phrozen3d/PublicAssets/releases/download/runtime-1.0.6.3/Phrozen.SlicerGo.Dental.Local.Agent_win_1.0.6.3.exe",
-        "sha256": "fd7c0fa301ddb99fbc2451fe1296938ffd3d2dcc8f42f1e7f5583cb76a9c3de4",
-        "size": 369413856
-      },
-      "mac_arm64": {
-        "url": "https://github.com/phrozen3d/PublicAssets/releases/download/runtime-1.0.6.3/Phrozen.SlicerGo.Dental.Local.Agent_mac_arm64_1.0.6.3.pkg",
-        "sha256": "1b115f0fd8b7771a86a91081627f20858a3b6bc4881a4ba582f1a717b59e57a3",
-        "size": 432183587
-      }
-    }
-  },
-  "runtime": {
-    "latest_version": "1.0.6.3",
-    "release_date": "2026-10-27",
-    "release_notes": "改善 SLA 支撐的頭部路徑與橋接間距，支撐異常時會顯示警告；修正支撐參數為 0 或支撐計算卡住的問題；印表機連線元件安全性更新。",
-    "component_package": {}
-  },
-  "min_secure_runtime": "1.0.6.3"
+    "schema_version":  1,
+    "launcher":  {
+                     "latest_version":  "1.0.6",
+                     "release_notes_url":  null,
+                     "download_page_url":  "https://github.com/phrozen3d/PublicAssets/releases/tag/runtime-1.0.6.4",
+                     "installer":  {
+                                       "win_x64":  {
+                                                       "url":  "https://github.com/phrozen3d/PublicAssets/releases/download/runtime-1.0.6.4/Phrozen.SlicerGo.Dental.Local.Agent_win_1.0.6.4.exe",
+                                                       "sha256":  "0dc5ddc29f950967ecdf82f30c82e146bd29a1e04074ad78a73fb04689b8cddb",
+                                                       "size":  370580744
+                                                   },
+                                       "mac_arm64":  {
+                                                         "url":  "https://github.com/phrozen3d/PublicAssets/releases/download/runtime-1.0.6.4/Phrozen.SlicerGo.Dental.Local.Agent_mac_arm64_1.0.6.4.pkg",
+                                                         "sha256":  "8037a789df2ce5f787afe7c5695dde64f950b72899d79c1b253b0f9b7f3af561",
+                                                         "size":  433720309
+                                                     }
+                                   },
+                     "release_date":  "2026-11-18",
+                     "release_notes":  "新增 Sonic XL 4K Plus 支援與開機自動啟動選項；改善支撐參數檢查與手動支撐編輯效能；修正切片、底座生成、模型編輯與 XL 4K Plus 列印控制等問題。"
+                 },
+    "runtime":  {
+                    "latest_version":  "1.0.6.4",
+                    "release_date":  "2026-11-18",
+                    "release_notes":  "新增 Sonic XL 4K Plus 支援與開機自動啟動選項；改善支撐參數檢查與手動支撐編輯效能；修正切片、底座生成、模型編輯與 XL 4K Plus 列印控制等問題。"
+                },
+    "min_secure_runtime":  "1.0.6.3"
 }
