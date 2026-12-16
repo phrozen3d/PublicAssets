@@ -1,28 +1,36 @@
 {
-    "schema_version":  1,
-    "launcher":  {
-                     "latest_version":  "1.0.6",
-                     "release_notes_url":  null,
-                     "download_page_url":  "https://github.com/phrozen3d/PublicAssets/releases/tag/runtime-1.0.6.4",
-                     "installer":  {
-                                       "win_x64":  {
-                                                       "url":  "https://github.com/phrozen3d/PublicAssets/releases/download/runtime-1.0.6.4/Phrozen.SlicerGo.Dental.Local.Agent_win_1.0.6.4.exe",
-                                                       "sha256":  "0dc5ddc29f950967ecdf82f30c82e146bd29a1e04074ad78a73fb04689b8cddb",
-                                                       "size":  370580744
-                                                   },
-                                       "mac_arm64":  {
-                                                         "url":  "https://github.com/phrozen3d/PublicAssets/releases/download/runtime-1.0.6.4/Phrozen.SlicerGo.Dental.Local.Agent_mac_arm64_1.0.6.4.pkg",
-                                                         "sha256":  "8037a789df2ce5f787afe7c5695dde64f950b72899d79c1b253b0f9b7f3af561",
-                                                         "size":  433720309
-                                                     }
-                                   },
-                     "release_date":  "2026-11-18",
-                     "release_notes":  "新增 Sonic XL 4K Plus 支援與開機自動啟動選項；改善支撐參數檢查與手動支撐編輯效能；修正切片、底座生成、模型編輯與 XL 4K Plus 列印控制等問題。"
-                 },
-    "runtime":  {
-                    "latest_version":  "1.0.6.4",
-                    "release_date":  "2026-11-18",
-                    "release_notes":  "新增 Sonic XL 4K Plus 支援與開機自動啟動選項；改善支撐參數檢查與手動支撐編輯效能；修正切片、底座生成、模型編輯與 XL 4K Plus 列印控制等問題。"
-                },
-    "min_secure_runtime":  "1.0.6.3"
+  "schema_version": 1,
+  "launcher": {
+    "latest_version": "1.0.7",
+    "release_notes_url": null,
+    "download_page_url": "https://github.com/phrozen3d/PublicAssets/releases/tag/runtime-1.0.7.4",
+    "installer": {
+      "win_x64": {
+        "url": "https://d1rb633qwaadid.cloudfront.net/slicergo-dental-local-agent/runtime-1.0.7.4/Phrozen.SlicerGo.Dental.Local.Agent_win_1.0.7.4.exe",
+        "urls": [
+          "https://d1rb633qwaadid.cloudfront.net/slicergo-dental-local-agent/runtime-1.0.7.4/Phrozen.SlicerGo.Dental.Local.Agent_win_1.0.7.4.exe",
+          "https://github.com/phrozen3d/PublicAssets/releases/download/runtime-1.0.7.4/Phrozen.SlicerGo.Dental.Local.Agent_win_1.0.7.4.exe"
+        ],
+        "sha256": "c7711ed5426ea2baf6cf56a9e47f12a263779fb42f97cad44132ed803ca97eca",
+        "size": 370771632
+      },
+      "mac_arm64": {
+        "url": "https://d1rb633qwaadid.cloudfront.net/slicergo-dental-local-agent/runtime-1.0.7.4/Phrozen.SlicerGo.Dental.Local.Agent_mac_arm64_1.0.7.4.pkg",
+        "urls": [
+          "https://d1rb633qwaadid.cloudfront.net/slicergo-dental-local-agent/runtime-1.0.7.4/Phrozen.SlicerGo.Dental.Local.Agent_mac_arm64_1.0.7.4.pkg",
+          "https://github.com/phrozen3d/PublicAssets/releases/download/runtime-1.0.7.4/Phrozen.SlicerGo.Dental.Local.Agent_mac_arm64_1.0.7.4.pkg"
+        ],
+        "sha256": "54a82f1bbbb7afd2593873f7b6617473b2c783de2e1020c61b79fd61dc66f8d5",
+        "size": 434023788
+      }
+    },
+    "release_date": "2026-12-15",
+    "release_notes": "Smarter auto arrange and hollowed U-arch bases; faster import, slicing and downloads; clearer error messages and stronger local security; many support and printer fixes."
+  },
+  "runtime": {
+    "latest_version": "1.0.7.4",
+    "release_date": "2026-12-15",
+    "release_notes": "Smarter auto arrange and hollowed U-arch bases; faster import, slicing and downloads; clearer error messages and stronger local security; many support and printer fixes."
+  },
+  "min_secure_runtime": "1.0.7.4"
 }
